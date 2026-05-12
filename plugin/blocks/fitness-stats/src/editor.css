@@ -1,0 +1,12 @@
+/**
+ * Editor-only styles for the Fitness Stats block.
+ * These apply only inside the Gutenberg editor.
+ */
+
+.fp-fitness-stats__loading {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 24px;
+	color: #6b7280;
+}

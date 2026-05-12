@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "fitpress/fitness-stats",
+	"version": "1.0.0",
+	"title": "Fitness Stats Dashboard",
+	"category": "widgets",
+	"icon": "heart",
+	"description": "Displays an interactive fitness statistics dashboard with workout summaries, weekly charts, and a leaderboard. Data is fetched live from the FitPress REST API.",
+	"keywords": [ "fitness", "workout", "stats", "health", "tracker" ],
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"background": true,
+			"text": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"attributes": {
+		"period": {
+			"type": "string",
+			"default": "month",
+			"enum": [ "week", "month", "year", "all" ]
+		},
+		"showLeaderboard": {
+			"type": "boolean",
+			"default": true
+		},
+		"showWeeklyChart": {
+			"type": "boolean",
+			"default": true
+		},
+		"leaderboardLimit": {
+			"type": "number",
+			"default": 5
+		},
+		"layout": {
+			"type": "string",
+			"default": "grid",
+			"enum": [ "grid", "compact" ]
+		}
+	},
+	"textdomain": "fitpress",
+	"editorStyle": "file:./src/editor.css",
+	"style": "file:./src/style.css",
+	"render": "file:./render.php"
+}

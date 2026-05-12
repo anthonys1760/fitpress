@@ -1,0 +1,257 @@
+/**
+ * FitPress Fitness Stats — Polished Dashboard Styles
+ * Shared by both Gutenberg editor and public frontend.
+ */
+
+/* ─── Dashboard Container ─── */
+
+.fp-fitness-stats {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 32px;
+	border-radius: 16px;
+	background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.fp-fitness-stats__title {
+	font-size: 1.5rem;
+	font-weight: 800;
+	margin: 0 0 28px;
+	color: #1e1b4b;
+	letter-spacing: -0.02em;
+}
+
+/* ─── Stat Cards ─── */
+
+.fp-stat-cards {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 16px;
+	margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+	.fp-stat-cards {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 480px) {
+	.fp-stat-cards {
+		grid-template-columns: 1fr;
+	}
+}
+
+.fp-stat-card {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	background: #ffffff;
+	border-radius: 12px;
+	padding: 20px;
+	border-left: 4px solid #e5e7eb;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.03);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fp-stat-card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 8px 24px rgba(79, 70, 229, 0.12), 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.fp-stat-card__icon {
+	font-size: 1.75rem;
+	flex-shrink: 0;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #f5f3ff;
+	border-radius: 12px;
+}
+
+.fp-stat-card__content {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.fp-stat-card__value {
+	font-size: 1.75rem;
+	font-weight: 800;
+	color: #1e1b4b;
+	line-height: 1.1;
+	letter-spacing: -0.02em;
+}
+
+.fp-stat-card__unit {
+	font-size: 0.75rem;
+	font-weight: 600;
+	color: #6b7280;
+	margin-left: 3px;
+	text-transform: lowercase;
+}
+
+.fp-stat-card__label {
+	font-size: 0.8rem;
+	font-weight: 500;
+	color: #6b7280;
+	margin-top: 4px;
+	letter-spacing: 0.01em;
+}
+
+/* ─── Chart Section ─── */
+
+.fp-chart-section {
+	background: #ffffff;
+	border-radius: 12px;
+	padding: 24px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.fp-chart-section h4 {
+	margin: 0 0 20px;
+	font-size: 1rem;
+	font-weight: 700;
+	color: #1e1b4b;
+	letter-spacing: -0.01em;
+}
+
+.fp-mini-chart {
+	display: block;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 420px;
+	height: auto;
+}
+
+.fp-mini-chart rect {
+	transition: opacity 0.2s ease;
+}
+
+.fp-mini-chart rect:hover {
+	opacity: 1 !important;
+}
+
+.fp-mini-chart__label {
+	font-size: 11px;
+	font-weight: 600;
+	fill: #6b7280;
+}
+
+.fp-chart__empty {
+	color: #9ca3af;
+	font-style: italic;
+	font-size: 0.85rem;
+	text-align: center;
+	padding: 24px 0;
+}
+
+/* ─── Leaderboard ─── */
+
+.fp-leaderboard {
+	background: #ffffff;
+	border-radius: 12px;
+	padding: 24px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.fp-leaderboard h4 {
+	margin: 0 0 16px;
+	font-size: 1rem;
+	font-weight: 700;
+	color: #1e1b4b;
+	letter-spacing: -0.01em;
+}
+
+.fp-leaderboard__row {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 12px 8px;
+	border-radius: 8px;
+	transition: background 0.15s ease;
+}
+
+.fp-leaderboard__row:hover {
+	background: #f5f3ff;
+}
+
+.fp-leaderboard__row + .fp-leaderboard__row {
+	border-top: 1px solid #f3f4f6;
+}
+
+.fp-leaderboard__rank {
+	font-weight: 800;
+	font-size: 0.9rem;
+	color: #ffffff;
+	background: #4f46e5;
+	min-width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.fp-leaderboard__avatar {
+	border-radius: 50%;
+	flex-shrink: 0;
+	box-shadow: 0 0 0 2px #e5e7eb;
+}
+
+.fp-leaderboard__name {
+	flex: 1;
+	font-size: 0.95rem;
+	font-weight: 600;
+	color: #1e1b4b;
+}
+
+.fp-leaderboard__stat {
+	font-weight: 800;
+	font-size: 1rem;
+	color: #4f46e5;
+}
+
+.fp-leaderboard__stat small {
+	font-weight: 500;
+	color: #6b7280;
+	margin-left: 2px;
+	font-size: 0.75rem;
+}
+
+/* ─── Loading State ─── */
+
+.fp-fitness-stats__loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	padding: 48px 0;
+	color: #6b7280;
+	font-size: 0.9rem;
+}
+
+/* ─── Layout: Compact ─── */
+
+.fp-layout--compact .fp-stat-cards {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.fp-layout--compact .fp-stat-card {
+	padding: 14px;
+}
+
+.fp-layout--compact .fp-stat-card__value {
+	font-size: 1.35rem;
+}
+
+.fp-layout--compact .fp-stat-card__icon {
+	width: 40px;
+	height: 40px;
+	font-size: 1.4rem;
+}
